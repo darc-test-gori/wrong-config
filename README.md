@@ -1,1 +1,1 @@
-si estas leyendo esto y sos shaito puto el que lee
+This is just an example of a readme
